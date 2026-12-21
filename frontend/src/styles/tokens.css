@@ -1,0 +1,33 @@
+:root,
+[data-theme='dark'] {
+  --bg: #0b1020;
+  --surface: #121a30;
+  --surface-2: #1a2440;
+  --border: #26324f;
+  --text: #e8ecf8;
+  --muted: #8a94b2;
+  --violet: #7c5cff;
+  --blue: #3da9ff;
+  --ok: #3ddc97;
+  --bad: #ff5c7a;
+  --grad: linear-gradient(135deg, var(--violet), var(--blue));
+  --shadow: 0 8px 30px rgba(0, 0, 0, .35);
+}
+
+[data-theme='light'] {
+  --bg: #f7f8fc;
+  --surface: #ffffff;
+  --surface-2: #eef1fa;
+  --border: #dde2f0;
+  --text: #121a30;
+  --muted: #5b6585;
+  --ok: #138a5b;
+  --bad: #d1294a;
+  --shadow: 0 8px 30px rgba(30, 40, 90, .10);
+}
+
+:root {
+  --radius: 16px;
+  --font: Inter, system-ui, 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, 'DejaVu Sans Mono', monospace;
+}
