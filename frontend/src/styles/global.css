@@ -236,4 +236,12 @@ footer {
     .nav .wrap {
         justify-content: space-between
     }
-}
+}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.chip{display:inline-block;padding:8px 14px;margin:0 6px 6px 0;border-radius:999px;border:1px solid var(--border);background:var(--surface-2);color:var(--text);font:inherit;font-size:.9rem;cursor:pointer}
+.chip.on{background:var(--grad);border-color:transparent;color:#fff}
+.chip input{width:64px;margin-left:6px;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:2px 6px}
+.lbl{margin:22px 0 10px;font-size:1rem}
+.custom{width:100%;margin-top:14px;padding:12px;border-radius:12px;background:var(--surface-2);color:var(--text);border:1px solid var(--border);font:inherit}
+.typebox.big{font-size:1.4rem;max-height:340px;overflow:auto}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.stat.card{padding:16px}
